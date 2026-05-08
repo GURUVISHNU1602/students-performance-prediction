@@ -1,0 +1,39 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}" />
+
+<div class="bg-animation"></div>
+
+<div class="center-box">
+  <div class="card">
+    
+    <div class="logo-circle">
+      🎓
+    </div>
+
+    <h2>Student Performance Prediction</h2>
+    <p class="subtitle">
+      Login to analyze and predict student results using Machine Learning
+    </p>
+
+    <form method="post">
+
+      <div class="input-box">
+        <span>👤</span>
+        <input name="username" placeholder="Enter Username" />
+      </div>
+
+      <div class="input-box">
+        <span>🔒</span>
+        <input name="password" type="password" placeholder="Enter Password" />
+      </div>
+
+      <button>Login</button>
+
+    </form>
+
+    <p class="register-text">
+      New User?
+      <a href="/register">Create Account</a>
+    </p>
+
+  </div>
+</div>
